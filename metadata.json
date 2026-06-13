@@ -1,0 +1,10 @@
+{
+  "name": "Bestie Interactive Card",
+  "description": "An interactive greeting card built for a best friend, with a camera feature to take a snapshot at the end.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
